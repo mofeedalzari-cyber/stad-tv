@@ -1,6 +1,0 @@
-{
-  "name": "Stad TV",
-  "description": "A premium sports and IPTV live streaming platform with dynamic match centers and a full admin management dashboard.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
